@@ -124,6 +124,8 @@ XGBoost의 AP 평균은 0.1388로 로지스틱 회귀의 0.1123 대비 약 23.6%
 
 | 활동 | 내용 | 자료 |
 | :--- | :--- | :--- |
+| **융복합지식학회 추계학술대회** | 2026.11.13 · 대학생논문경진대회 **우수논문상 공동 수상**. 보행자 안전 연구의 모델링·성능 검증 및 구두 발표 담당 | [연구실 수상 기록](https://sites.google.com/view/knusserz/research-time-line-photo/%EC%97%B0%EA%B5%AC%EC%99%80-%ED%95%99%EC%88%A0-2026-%ED%95%98%EB%B0%98%EA%B8%B0-12knu#h.19f15e3eb48800cf_84) · [학회 논문집 25–28쪽](https://www.scvk.or.kr/boards/notice/42471/detail/community/notice/) |
+| **D-G2CAM 2026** | 2026.10.27 · 보행자 안전 현장점검 후보를 선별한 연구를 포스터로 발표 | [발표 포스터](https://github.com/FreeRease/dg2cam-pedestrian-hotspots/blob/main/docs/dg2cam-research-poster.pdf) · [공식 프로그램](https://www.d-g2cam.com/program_2026.asp) |
 | **LG Aimers / Data Intelligence 3기** | LG AI연구원 주관 활동 · 2023.07.01–2023.09.18 | [활동 대회](https://dacon.io/competitions/official/236129/overview/description) · [공식 사이트](https://www.lgaimers.ai/) |
 | **제주 특산물 가격 예측 AI 경진대회** | 개인 참가 · **68위 / 1,093 · 상위 약 6.2%** | [DACON 성적 기록](https://dacon.io/myprofile/421398/competition) · [대회 소개](https://dacon.io/competitions/official/236176/overview/description) |
 
