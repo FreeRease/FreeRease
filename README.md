@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="#selected-projects">대표 프로젝트</a> ·
+  <a href="#project-notes">실험 기록</a> ·
   <a href="#technical-skills">기술 역량</a> ·
   <a href="#experience">활동 이력</a>
 </p>
@@ -101,6 +102,16 @@ XGBoost의 AP 평균은 0.1388로 로지스틱 회귀의 0.1123 대비 약 23.6%
 [상세 README](https://github.com/FreeRease/zipchak-data-modeling) · [분야별 메타데이터](https://github.com/FreeRease/zipchak-data-modeling/blob/main/feature-metadata.json)
 
 </details>
+
+## Project Notes
+
+### [한국어 뉴스 제목 분류 · KLUE YNAT](https://github.com/FreeRease/FreeRease/tree/main/projects/ynat)
+
+사회 기사를 생활문화로 잘못 분류한 사례가 많아, CBOW 기반 LSTM과 문자·단어 TF-IDF를 결합한 LinearSVC를 비교했습니다. 오류 분석에 사용한 공식 Dev 9,107건에서 **Macro-F1은 0.5944 → 0.7964**, 사회 분야 재현율은 **42.34% → 75.36%**였습니다.
+
+### [남자 도마 영상 분석 · 동작 검출과 수행 점수 예측](https://github.com/FreeRease/FreeRease/tree/main/projects/vault)
+
+남자 도마 64시도에서 손을 짚은 구간을 찾은 횟수는 여자 도마 영상을 학습에 추가한 뒤 **4회에서 23회**로 늘었습니다(AI 보조 판독 기준). 이 중 19시도로 진행한 별도 실험에서는 손 지지·제2비행 시간을 추가하자 점수 예측 오차가 오히려 커졌습니다(**MAE 0.242 → 0.266점**).
 
 ## Technical Skills
 
