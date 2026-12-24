@@ -1,5 +1,7 @@
 # 한국어 뉴스 제목 분류 · KLUE YNAT
 
+> [한국어 뉴스 제목 분류 저장소](https://github.com/FreeRease/korean-news-classification) · [오분류 이동 그림](https://github.com/FreeRease/korean-news-classification/blob/main/figures/error-flow.svg) · [모델 실행 예제](https://github.com/FreeRease/korean-news-classification/blob/main/docs/run.md)
+
 뉴스 제목만 읽고 기사를 일곱 분야 중 하나로 분류하는 팀 프로젝트였습니다. 저는 모델을 구현하고, 어떤 기사에서 두 모델의 판단이 엇갈리는지 분석했습니다.
 
 ## 사회 기사 절반 이상을 놓친 기준 모델
@@ -47,7 +49,9 @@
 
 같은 평가 자료에서 후속 모델은 사회 기사를 더 많이 찾아냈고, 일곱 분야의 평균 F1도 높았습니다. 다만 공식 Dev에서 오류를 살펴본 뒤 후속 실험을 설계했습니다. 아직 보지 않은 제목에서도 같은 폭으로 개선될지는 별도 평가가 필요합니다.
 
-자료 정제, 제목 표현, 분류기와 가중치를 함께 바꿨습니다. 글자 조합의 기여만 확인하려면 학습 자료·분류기·가중치를 고정하고 단어만 쓰는 경우와 글자를 함께 쓰는 경우를 비교해야 합니다.
+제목 표현만 바꾼 비교도 진행했습니다. 내부 검증 4,568건에서 같은 학습 자료와 LinearSVC 설정(C=1, 사회 가중치 1, 증강 없음)을 썼을 때 Macro-F1은 단어만 쓰면 **0.7950**, 글자만 쓰면 **0.8328**, 둘을 합치면 **0.8306**이었습니다. 글자 조합을 쓰는 두 방식이 모두 단어만 썼을 때보다 좋았습니다. [아홉 후보의 조건과 점수](https://github.com/FreeRease/korean-news-classification/blob/main/results/validation.csv)에서 이 세 조건을 비교할 수 있습니다.
+
+공식 Dev에서 비교한 두 모델은 자료 정제, 분류기와 가중치까지 함께 바꿨습니다. 따라서 전체 개선 폭을 글자 조합만의 효과로 해석할 수는 없습니다.
 
 ## 수치 확인
 
